@@ -42,19 +42,6 @@ body {
   fill: #6ea8fe;
 }
 
-.parte-restada {
-  fill: url(#rayas-resta);
-}
-
-.rayas-fondo {
-  fill: #e2e8f0;
-}
-
-.rayas-linea {
-  stroke: #94a3b8;
-  stroke-width: 2;
-}
-
 .borde {
   fill: none;
   stroke-width: 2.6;
@@ -102,19 +89,4 @@ body {
   font-size: 14px;
   font-weight: bold;
   fill: #64748b;
-}
-
-/* Leyenda del inciso g */
-.leyenda text {
-  font-size: 10.5px;
-  fill: #1e293b;
-}
-
-.muestra-restada {
-  fill: url(#rayas-resta);
-  stroke: #94a3b8;
-}
-
-.muestra-resultado {
-  fill: #6ea8fe;
 }
