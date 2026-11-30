@@ -1,0 +1,154 @@
+/* ---------- Variables de color ---------- */
+:root {
+    --color-fondo: #eef1f8;
+    --color-texto: #1f2347;
+    --color-texto-suave: #5b6085;
+    --color-encabezado: #2e2a78;
+    --color-conjunto-relleno: #f5f3ff;
+    --color-conjunto-borde: #c4b8f2;
+    --color-flecha: #0d9488;
+    --color-nodo-a: #8b5cf6;
+    --color-aro-a: #ddd6fe;
+    --color-nodo-e: #312e81;
+    --color-aro-e: #c7d2fe;
+    --color-nodo-i: #4f7bd9;
+    --color-aro-i: #dbe7fb;
+}
+
+/* ---------- Base ---------- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--color-fondo);
+    color: var(--color-texto);
+    padding-bottom: 48px;
+}
+
+.definiciones {
+    position: absolute;
+}
+
+/* ---------- Encabezado ---------- */
+.encabezado {
+    background: var(--color-encabezado);
+    color: #ffffff;
+    text-align: center;
+    padding: 32px 16px 36px;
+    margin-bottom: 32px;
+}
+
+.encabezado-titulo {
+    font-size: 1.7rem;
+    font-weight: 600;
+}
+
+.encabezado-texto {
+    margin-top: 6px;
+    color: #d9d6f7;
+}
+
+/* ---------- Galería ---------- */
+.galeria-digrafos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 24px;
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.digrafo {
+    background: #ffffff;
+    border-radius: 14px;
+    border-top: 5px solid var(--color-acento);
+    padding: 18px 16px 20px;
+    text-align: center;
+    box-shadow: 0 4px 14px rgba(40, 45, 100, 0.1);
+}
+
+.digrafo-irreflexivo   { --color-acento: #8b5cf6; }
+.digrafo-simetrico     { --color-acento: #0d9488; }
+.digrafo-antisimetrico { --color-acento: #e0794a; }
+.digrafo-transitivo    { --color-acento: #4f7bd9; }
+
+.digrafo-titulo {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.digrafo-dibujo {
+    display: block;
+    width: 100%;
+    max-width: 260px;
+    height: auto;
+    margin: 0 auto;
+}
+
+.digrafo-relacion {
+    margin-top: 10px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.05rem;
+}
+
+.digrafo-descripcion {
+    margin-top: 6px;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    color: var(--color-texto-suave);
+}
+
+/* ---------- Conjunto A ---------- */
+.conjunto {
+    fill: var(--color-conjunto-relleno);
+    stroke: var(--color-conjunto-borde);
+    stroke-width: 2;
+}
+
+.conjunto-etiqueta {
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+    font-size: 20px;
+    fill: var(--color-texto-suave);
+}
+
+/* ---------- Nodos ---------- */
+.nodo {
+    stroke-width: 5;
+    filter: drop-shadow(0 2px 3px rgba(30, 30, 80, 0.3));
+}
+
+.nodo-a {
+    fill: var(--color-nodo-a);
+    stroke: var(--color-aro-a);
+}
+
+.nodo-e {
+    fill: var(--color-nodo-e);
+    stroke: var(--color-aro-e);
+}
+
+.nodo-i {
+    fill: var(--color-nodo-i);
+    stroke: var(--color-aro-i);
+}
+
+.nodo-letra {
+    fill: #ffffff;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* ---------- Flechas y lazos ---------- */
+.flecha {
+    fill: none;
+    stroke: var(--color-flecha);
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    marker-end: url(#punta-flecha);
+}

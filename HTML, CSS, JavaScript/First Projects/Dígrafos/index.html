@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dígrafos de las propiedades de las relaciones</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- Definición compartida de la punta de flecha -->
+    <svg class="definiciones" width="0" height="0" aria-hidden="true" focusable="false">
+        <defs>
+            <marker id="punta-flecha" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M 1 1 L 9 5 L 1 9 Z" fill="#0d9488"/>
+            </marker>
+        </defs>
+    </svg>
+<header class="encabezado">
+    <h1 class="encabezado-titulo">Dígrafos de ejemplo</h1>
+    <p class="encabezado-texto">Propiedades de las relaciones sobre un conjunto A</p>
+</header>
+    <main class="galeria-digrafos">
+    <!-- Relación irreflexiva -->
+    <figure class="digrafo digrafo-irreflexivo">
+        <figcaption class="digrafo-titulo">Relación irreflexiva</figcaption>
+        <svg class="digrafo-dibujo" viewBox="0 0 240 240" role="img" aria-label="Dígrafo irreflexivo: flechas entre a y e, sin lazos">
+        <circle class="conjunto" cx="120" cy="120" r="108"/>
+        <text class="conjunto-etiqueta" x="44" y="52"></text>
+        <path class="flecha" d="M 91 119 Q 120 92 146 117"/>
+        <path class="flecha" d="M 149 141 Q 120 168 94 143"/>
+        <circle class="nodo nodo-a" cx="72" cy="130" r="22"/>
+        <text class="nodo-letra" x="72" y="130" dy="7" text-anchor="middle">a</text>
+        <circle class="nodo nodo-e" cx="168" cy="130" r="22"/>
+        <text class="nodo-letra" x="168" y="130" dy="7" text-anchor="middle">e</text>
+        </svg>
+        <p class="digrafo-relacion">R = {(a, e), (e, a)}</p>
+    </figure>
+    <!-- Relación simétrica -->
+    <figure class="digrafo digrafo-simetrico">
+        <figcaption class="digrafo-titulo">Relación simétrica</figcaption>
+        <svg class="digrafo-dibujo" viewBox="0 0 240 240" role="img" aria-label="Dígrafo simétrico: lazo en a y flechas de ida y vuelta entre a y e">
+        <circle class="conjunto" cx="120" cy="120" r="108"/>
+        <text class="conjunto-etiqueta" x="44" y="52"></text>
+        <path class="flecha" d="M 62 107 C 40 58, 104 58, 82 107"/>
+        <path class="flecha" d="M 91 119 Q 120 92 146 117"/>
+        <path class="flecha" d="M 149 141 Q 120 168 94 143"/>
+        <circle class="nodo nodo-a" cx="72" cy="130" r="22"/>
+        <text class="nodo-letra" x="72" y="130" dy="7" text-anchor="middle">a</text>
+        <circle class="nodo nodo-e" cx="168" cy="130" r="22"/>
+        <text class="nodo-letra" x="168" y="130" dy="7" text-anchor="middle">e</text>
+        </svg>
+        <p class="digrafo-relacion">R = {(a, a), (a, e), (e, a)}</p>
+    </figure>
+    <!-- Relación antisimétrica -->
+    <figure class="digrafo digrafo-antisimetrico">
+        <figcaption class="digrafo-titulo">Relación antisimétrica</figcaption>
+        <svg class="digrafo-dibujo" viewBox="0 0 240 240" role="img" aria-label="Dígrafo antisimétrico: lazo en a y una sola flecha de a hacia e">
+        <circle class="conjunto" cx="120" cy="120" r="108"/>
+        <text class="conjunto-etiqueta" x="44" y="52"></text>
+        <path class="flecha" d="M 62 107 C 40 58, 104 58, 82 107"/>
+        <path class="flecha" d="M 98 130 L 142 130"/>
+        <circle class="nodo nodo-a" cx="72" cy="130" r="22"/>
+        <text class="nodo-letra" x="72" y="130" dy="7" text-anchor="middle">a</text>
+        <circle class="nodo nodo-e" cx="168" cy="130" r="22"/>
+        <text class="nodo-letra" x="168" y="130" dy="7" text-anchor="middle">e</text>
+        </svg>
+        <p class="digrafo-relacion">R = {(a, a), (a, e)}</p>
+    </figure>
+    <!-- Relación transitiva -->
+    <figure class="digrafo digrafo-transitivo">
+        <figcaption class="digrafo-titulo">Relación transitiva</figcaption>
+        <svg class="digrafo-dibujo" viewBox="0 0 240 240" role="img" aria-label="Dígrafo transitivo: a hacia e, e hacia i y a hacia i">
+        <circle class="conjunto" cx="120" cy="120" r="108"/>
+        <text class="conjunto-etiqueta" x="44" y="52"></text>
+        <path class="flecha" d="M 73 147 L 106 93"/>
+        <path class="flecha" d="M 134 93 L 167 147"/>
+        <path class="flecha" d="M 77 185 Q 120 214 163 185"/>
+        <circle class="nodo nodo-a" cx="60" cy="168" r="22"/>
+        <text class="nodo-letra" x="60" y="168" dy="7" text-anchor="middle">a</text>
+        <circle class="nodo nodo-e" cx="120" cy="70" r="22"/>
+        <text class="nodo-letra" x="120" y="70" dy="7" text-anchor="middle">e</text>
+        <circle class="nodo nodo-i" cx="180" cy="168" r="22"/>
+        <text class="nodo-letra" x="180" y="168" dy="7" text-anchor="middle">i</text>
+        </svg>
+        <p class="digrafo-relacion">R = {(a, e), (e, i), (a, i)}</p>
+    </figure>
+</main>
+</body>
+</html>
