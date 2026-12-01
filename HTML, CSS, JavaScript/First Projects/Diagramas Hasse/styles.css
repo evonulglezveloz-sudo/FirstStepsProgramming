@@ -1,0 +1,159 @@
+/* ---------- Variables de color ---------- */
+:root {
+    --color-fondo: #eef1f8;
+    --color-texto: #1f2347;
+    --color-texto-suave: #5b6085;
+    --color-encabezado: #2e2a78;
+    --color-acento: #8b5cf6;
+    --color-conjunto-relleno: #f5f3ff;
+    --color-conjunto-borde: #c4b8f2;
+    --color-flecha: #0d9488;
+    --color-aro: #ede9fe;
+}
+
+/* ---------- Base ---------- */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--color-fondo);
+    color: var(--color-texto);
+    padding-bottom: 48px;
+}
+
+.definiciones { position: absolute; }
+
+/* ---------- Encabezado ---------- */
+.encabezado {
+    background: var(--color-encabezado);
+    color: #ffffff;
+    text-align: center;
+    padding: 32px 16px 36px;
+}
+
+.encabezado-titulo { font-size: 1.7rem; font-weight: 600; }
+.encabezado-texto { margin-top: 6px; color: #d9d6f7; }
+
+/* ---------- Datos del problema ---------- */
+.datos {
+    max-width: 920px;
+    margin: -20px auto 28px;
+    padding: 16px 20px;
+    background: #e4e3fb;
+    border-radius: 12px;
+    text-align: center;
+    line-height: 1.7;
+    box-shadow: 0 4px 14px rgba(40, 45, 100, 0.1);
+}
+
+.datos-relacion { font-family: Georgia, "Times New Roman", serif; }
+
+/* ---------- Pasos ---------- */
+.pasos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 24px;
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.paso {
+    background: #ffffff;
+    border-radius: 14px;
+    border-top: 5px solid var(--color-acento);
+    padding: 18px 16px 20px;
+    box-shadow: 0 4px 14px rgba(40, 45, 100, 0.1);
+}
+
+.paso-final { --color-acento: #0d9488; }
+
+.paso-encabezado {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.paso-numero {
+    flex-shrink: 0;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: var(--color-acento);
+    color: #ffffff;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.paso-instruccion {
+    font-size: 0.95rem;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+.paso-dibujo {
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    margin: 0 auto;
+}
+
+.paso-explicacion {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: var(--color-texto-suave);
+}
+
+/* ---------- Dibujo ---------- */
+.conjunto {
+    fill: var(--color-conjunto-relleno);
+    stroke: var(--color-conjunto-borde);
+    stroke-width: 2;
+}
+
+.nodo {
+    stroke: var(--color-aro);
+    stroke-width: 4;
+    filter: drop-shadow(0 2px 3px rgba(30, 30, 80, 0.3));
+}
+
+.nodo-a { fill: #8b5cf6; }
+.nodo-b { fill: #6366f1; }
+.nodo-c { fill: #4f7bd9; }
+.nodo-d { fill: #312e81; }
+.nodo-e { fill: #b53fc7; }
+
+.nodo-letra {
+    fill: #ffffff;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.flecha {
+    fill: none;
+    stroke: var(--color-flecha);
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    marker-end: url(#punta-flecha);
+}
+
+.arista {
+    fill: none;
+    stroke: var(--color-flecha);
+    stroke-width: 2.5;
+    stroke-linecap: round;
+}
+
+.punto { fill: #312e81; }
+
+.punto-letra {
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+    font-size: 20px;
+    fill: var(--color-texto);
+}

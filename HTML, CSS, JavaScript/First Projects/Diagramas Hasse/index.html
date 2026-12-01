@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diagrama de Hasse</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- Definición compartida de la punta de flecha -->
+    <svg class="definiciones" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+        <marker id="punta-flecha" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+        <path d="M 1 1 L 9 5 L 1 9 Z" fill="#0d9488"/>
+        </marker>
+    </defs>
+    </svg>
+    <header class="encabezado">
+        <h1 class="encabezado-titulo">R7. Diagrama de Hasse</h1>
+        <p class="encabezado-texto">Desarrollo paso a paso</p>
+    </header>
+<section class="datos">
+    <p class="datos-conjunto"><strong>Conjunto</strong> A = {a, b, c, d, e}</p>
+    <p class="datos-relacion"><strong>Relación</strong> R = {(a,a), (a,c), (a,d), (a,e), (b,b), (b,c), (b,d), (b,e), (c,c), (c,d), (c,e), (d,d), (e,e)}</p>
+</section>
+    <main class="pasos">
+        <article class="paso">
+            <header class="paso-encabezado">
+                <span class="paso-numero">1</span>
+                <h2 class="paso-instruccion">Representa la relación como dígrafo.</h2>
+            </header>
+    <svg class="paso-dibujo" viewBox="0 0 300 300" role="img" aria-label="Dígrafo completo de R"><circle class="conjunto" cx="150" cy="150" r="146"/><path class="flecha" d="M 96.7 239 C 86.6 284 41.4 250.8 78.5 228.8"/><path class="flecha" d="M 218.7 227.7 C 258.6 250.8 213.4 284 203.5 241.9"/><path class="flecha" d="M 245.6 109.2 C 280.2 78.7 297.3 132.1 254.4 128.1"/><path class="flecha" d="M 140.5 46.7 C 121.9 4.5 178.1 4.5 161.1 44.2"/><path class="flecha" d="M 48.5 127.4 C 2.7 132.1 19.8 78.7 52.5 107"/><path class="flecha" d="M 115 208.7 L 216.2 135.9"/><path class="flecha" d="M 104.5 201 L 143.2 82.9"/><path class="flecha" d="M 91.5 201 L 72.8 143.9"/><path class="flecha" d="M 208.5 201 L 227.2 143.9"/><path class="flecha" d="M 195.5 201 L 156.8 82.9"/><path class="flecha" d="M 185 208.7 L 83.8 135.9"/><path class="flecha" d="M 217 110.7 L 167.8 74.9"/><path class="flecha" d="M 213 123 L 88 123"/><circle class="nodo nodo-d" cx="150" cy="62" r="18"/><text class="nodo-letra" x="150" y="62" dy="6" text-anchor="middle">d</text><circle class="nodo nodo-c" cx="234" cy="123" r="18"/><text class="nodo-letra" x="234" y="123" dy="6" text-anchor="middle">c</text><circle class="nodo nodo-b" cx="202" cy="221" r="18"/><text class="nodo-letra" x="202" y="221" dy="6" text-anchor="middle">b</text><circle class="nodo nodo-a" cx="98" cy="221" r="18"/><text class="nodo-letra" x="98" y="221" dy="6" text-anchor="middle">a</text><circle class="nodo nodo-e" cx="66" cy="123" r="18"/><text class="nodo-letra" x="66" y="123" dy="6" text-anchor="middle">e</text></svg>
+        <p class="paso-explicacion">Cada elemento de A es un vértice y cada par (x, y) de R es una flecha de x hacia y; los pares (x, x) quedan como lazos. R tiene 13 pares: 5 lazos y 8 flechas.</p>
+    </article>
+    <article class="paso">
+        <header class="paso-encabezado">
+            <span class="paso-numero">2</span>
+            <h2 class="paso-instruccion">Si existe una relación reflexiva en el dígrafo, borra los lazos para simplificar.</h2>
+        </header>
+    <svg class="paso-dibujo" viewBox="0 0 300 300" role="img" aria-label="Dígrafo sin lazos"><circle class="conjunto" cx="150" cy="150" r="146"/><path class="flecha" d="M 115 208.7 L 216.2 135.9"/><path class="flecha" d="M 104.5 201 L 143.2 82.9"/><path class="flecha" d="M 91.5 201 L 72.8 143.9"/><path class="flecha" d="M 208.5 201 L 227.2 143.9"/><path class="flecha" d="M 195.5 201 L 156.8 82.9"/><path class="flecha" d="M 185 208.7 L 83.8 135.9"/><path class="flecha" d="M 217 110.7 L 167.8 74.9"/><path class="flecha" d="M 213 123 L 88 123"/><circle class="nodo nodo-d" cx="150" cy="62" r="18"/><text class="nodo-letra" x="150" y="62" dy="6" text-anchor="middle">d</text><circle class="nodo nodo-c" cx="234" cy="123" r="18"/><text class="nodo-letra" x="234" y="123" dy="6" text-anchor="middle">c</text><circle class="nodo nodo-b" cx="202" cy="221" r="18"/><text class="nodo-letra" x="202" y="221" dy="6" text-anchor="middle">b</text><circle class="nodo nodo-a" cx="98" cy="221" r="18"/><text class="nodo-letra" x="98" y="221" dy="6" text-anchor="middle">a</text><circle class="nodo nodo-e" cx="66" cy="123" r="18"/><text class="nodo-letra" x="66" y="123" dy="6" text-anchor="middle">e</text></svg>
+        <p class="paso-explicacion">R es reflexiva porque (a, a), (b, b), (c, c), (d, d) y (e, e) pertenecen a R. Como esa información ya se sobreentiende, se borran los 5 lazos.</p>
+    </article>
+    <article class="paso">
+        <header class="paso-encabezado">
+            <span class="paso-numero">3</span>
+            <h2 class="paso-instruccion">Si existe una relación transitiva en el dígrafo, borra las aristas de dicha relación, para simplificar.</h2>
+        </header>
+    <svg class="paso-dibujo" viewBox="0 0 300 300" role="img" aria-label="Dígrafo sin aristas transitivas"><circle class="conjunto" cx="150" cy="150" r="146"/><path class="flecha" d="M 115 208.7 L 216.2 135.9"/><path class="flecha" d="M 208.5 201 L 227.2 143.9"/><path class="flecha" d="M 217 110.7 L 167.8 74.9"/><path class="flecha" d="M 213 123 L 88 123"/><circle class="nodo nodo-d" cx="150" cy="62" r="18"/><text class="nodo-letra" x="150" y="62" dy="6" text-anchor="middle">d</text><circle class="nodo nodo-c" cx="234" cy="123" r="18"/><text class="nodo-letra" x="234" y="123" dy="6" text-anchor="middle">c</text><circle class="nodo nodo-b" cx="202" cy="221" r="18"/><text class="nodo-letra" x="202" y="221" dy="6" text-anchor="middle">b</text><circle class="nodo nodo-a" cx="98" cy="221" r="18"/><text class="nodo-letra" x="98" y="221" dy="6" text-anchor="middle">a</text><circle class="nodo nodo-e" cx="66" cy="123" r="18"/><text class="nodo-letra" x="66" y="123" dy="6" text-anchor="middle">e</text></svg>
+        <p class="paso-explicacion">Como (a, c) y (c, d) están en R, la transitividad obliga a que (a, d) también esté, así que esa arista sobra. Lo mismo ocurre con (a, e), (b, d) y (b, e). Al borrarlas quedan (a, c), (b, c), (c, d) y (c, e).</p>
+    </article>
+    <article class="paso">
+        <header class="paso-encabezado">
+            <span class="paso-numero">4</span>
+            <h2 class="paso-instruccion">Redibuja el dígrafo, ahora con todas las aristas apuntando hacia arriba.</h2>
+        </header>
+    <svg class="paso-dibujo" viewBox="0 0 300 300" role="img" aria-label="Dígrafo con aristas hacia arriba"><circle class="conjunto" cx="150" cy="150" r="146"/><path class="flecha" d="M 102.6 213.2 L 136.8 167.6"/><path class="flecha" d="M 197.4 213.2 L 163.2 167.6"/><path class="flecha" d="M 137.4 133.2 L 103.2 87.6"/><path class="flecha" d="M 162.6 133.2 L 196.8 87.6"/><circle class="nodo nodo-a" cx="90" cy="230" r="18"/><text class="nodo-letra" x="90" y="230" dy="6" text-anchor="middle">a</text><circle class="nodo nodo-b" cx="210" cy="230" r="18"/><text class="nodo-letra" x="210" y="230" dy="6" text-anchor="middle">b</text><circle class="nodo nodo-c" cx="150" cy="150" r="18"/><text class="nodo-letra" x="150" y="150" dy="6" text-anchor="middle">c</text><circle class="nodo nodo-d" cx="90" cy="70" r="18"/><text class="nodo-letra" x="90" y="70" dy="6" text-anchor="middle">d</text><circle class="nodo nodo-e" cx="210" cy="70" r="18"/><text class="nodo-letra" x="210" y="70" dy="6" text-anchor="middle">e</text></svg>
+        <p class="paso-explicacion">Se acomodan los vértices por niveles: a y b abajo, c en medio, d y e arriba. Así todas las flechas suben.</p>
+    </article>
+    <article class="paso">
+        <header class="paso-encabezado">
+            <span class="paso-numero">5</span>
+            <h2 class="paso-instruccion">Elimina la dirección de las flechas.</h2>
+        </header>
+    <svg class="paso-dibujo" viewBox="0 0 300 300" role="img" aria-label="Grafo sin dirección"><circle class="conjunto" cx="150" cy="150" r="146"/><path class="arista" d="M 102.6 213.2 L 139.2 164.4"/><path class="arista" d="M 197.4 213.2 L 160.8 164.4"/><path class="arista" d="M 137.4 133.2 L 100.8 84.4"/><path class="arista" d="M 162.6 133.2 L 199.2 84.4"/><circle class="nodo nodo-a" cx="90" cy="230" r="18"/><text class="nodo-letra" x="90" y="230" dy="6" text-anchor="middle">a</text><circle class="nodo nodo-b" cx="210" cy="230" r="18"/><text class="nodo-letra" x="210" y="230" dy="6" text-anchor="middle">b</text><circle class="nodo nodo-c" cx="150" cy="150" r="18"/><text class="nodo-letra" x="150" y="150" dy="6" text-anchor="middle">c</text><circle class="nodo nodo-d" cx="90" cy="70" r="18"/><text class="nodo-letra" x="90" y="70" dy="6" text-anchor="middle">d</text><circle class="nodo nodo-e" cx="210" cy="70" r="18"/><text class="nodo-letra" x="210" y="70" dy="6" text-anchor="middle">e</text></svg>
+        <p class="paso-explicacion">Como todas las aristas van hacia arriba, el sentido ya se entiende por la posición y se pueden quitar las puntas de flecha.</p>
+    </article>
+    <article class="paso paso-final">
+        <header class="paso-encabezado">
+            <span class="paso-numero">6</span>
+            <h2 class="paso-instruccion">Convierte los círculos de los vértices en puntos.</h2>
+        </header>
+    <svg class="paso-dibujo" viewBox="0 0 300 300" role="img" aria-label="Diagrama de Hasse"><circle class="conjunto" cx="150" cy="150" r="146"/><path class="arista" d="M 90 230 L 150 150"/><path class="arista" d="M 210 230 L 150 150"/><path class="arista" d="M 150 150 L 90 70"/><path class="arista" d="M 150 150 L 210 70"/><circle class="punto" cx="90" cy="230" r="7"/><text class="punto-letra" x="74" y="230" dy="6" text-anchor="middle">a</text><circle class="punto" cx="210" cy="230" r="7"/><text class="punto-letra" x="226" y="230" dy="6" text-anchor="middle">b</text><circle class="punto" cx="150" cy="150" r="7"/><text class="punto-letra" x="166" y="150" dy="6" text-anchor="middle">c</text><circle class="punto" cx="90" cy="70" r="7"/><text class="punto-letra" x="74" y="70" dy="6" text-anchor="middle">d</text><circle class="punto" cx="210" cy="70" r="7"/><text class="punto-letra" x="226" y="70" dy="6" text-anchor="middle">e</text></svg>
+        <p class="paso-explicacion">Cada círculo se sustituye por un punto con su etiqueta. El resultado es el diagrama de Hasse de R.</p>
+    </article>
+    </main>
+</body>
+</html>
