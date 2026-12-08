@@ -1,4 +1,4 @@
-<img width="500px" alt="1er Semestre" src="https://cdn.phototourl.com/member/2026-12-08-39c44873-306a-48ac-80b5-47b1cd45ed72.png" />
+<img width="1000px" alt="1er Semestre" src="https://cdn.phototourl.com/member/2026-12-08-39c44873-306a-48ac-80b5-47b1cd45ed72.png" />
 
 <h1 align="center">Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">, I'm Evan González</h1>
 
