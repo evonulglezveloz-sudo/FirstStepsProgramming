@@ -1,3 +1,84 @@
+1. NOMBRE DEL PROYECTO
+--------------------------------------------------------------------------------
+Diagramas de Venn: representación visual en SVG de siete operaciones entre
+conjuntos.
+ 
+2. DESCRIPCIÓN GENERAL
+--------------------------------------------------------------------------------
+Diagramas de Venn es una página web educativa que ilustra operaciones de
+intersección, unión, complemento y diferencia. Cada diagrama distribuye los
+elementos en sus regiones y resalta en azul el resultado.
+ 
+Los datos representados son:
+ 
+    U = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14}
+    A = {2, 4, 6, 8, 10, 12, 14}
+    B = {1, 2, 3, 5, 8, 13}
+    C = {1, 2, 4, 6, 7, 10, 11, 13}
+ 
+Está desarrollada con HTML, CSS y SVG, sin JavaScript ni bibliotecas externas.
+ 
+3. ¿QUÉ HACE EL PROYECTO?
+--------------------------------------------------------------------------------
+Presenta siete diagramas, uno por operación:
+ 
+    a) B ∩ C    = {1, 2, 13}
+    b) C′       = {3, 5, 8, 9, 12, 14}
+    c) B ∪ C    = {1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 13}
+    d) A ∩ C    = {2, 4, 6, 10}
+    e) A′       = {1, 3, 5, 7, 9, 11, 13}
+    f) B − A    = {1, 3, 5, 13}
+    g) C − B′   = {1, 2, 13}
+ 
+El usuario puede recorrer la página y comparar las regiones resaltadas. Los
+diagramas son estáticos: no permiten introducir otros conjuntos.
+ 
+4. CARACTERÍSTICAS PRINCIPALES
+--------------------------------------------------------------------------------
+- Resultado de cada operación identificado mediante color.
+- Color propio para el borde y el nombre de los conjuntos A, B y C.
+- Elementos colocados en la región que les corresponde.
+- Representación específica de C − B′ con los conjuntos C y B′.
+- Gráficos vectoriales que se adaptan al ancho disponible.
+- Título accesible asociado a cada diagrama.
+ 
+5. TECNOLOGÍAS UTILIZADAS
+--------------------------------------------------------------------------------
+- HTML5: estructura semántica con main, section y figure.
+- SVG: círculos, rectángulos, texto y recortes con clipPath.
+- CSS3: estilos de las figuras, colores y ajuste de tamaño.
+- Atributos ARIA: asociación de cada gráfico con su título.
+ 
+6. FUNCIONAMIENTO
+--------------------------------------------------------------------------------
+index.html contiene los siete gráficos y styles.css define su apariencia. Las
+regiones se construyen superponiendo figuras SVG en un orden determinado:
+ 
+a) Intersección: un círculo resaltado se recorta con la forma del otro mediante
+   clipPath.
+b) Unión: se rellenan los dos círculos.
+c) Complemento: se colorea el universo y se cubre en blanco el conjunto.
+d) Diferencia: se colorea el primer conjunto y se cubre en blanco el que se
+   resta.
+ 
+Después se dibujan los bordes, elementos y nombres para que permanezcan visibles
+sobre los rellenos.
+ 
+7. OBJETIVO DEL PROYECTO
+--------------------------------------------------------------------------------
+Facilitar la comprensión de las operaciones entre conjuntos, mostrando de forma
+visual qué elementos forman parte de cada resultado.
+ 
+8. CONOCIMIENTOS APLICADOS
+--------------------------------------------------------------------------------
+- Teoría de conjuntos: intersección, unión, complemento y diferencia.
+- Dibujo vectorial con SVG y sistema de coordenadas.
+- Recorte de figuras y orden de superposición.
+- HTML semántico y accesibilidad básica.
+- Reutilización de estilos mediante clases CSS.
+- Diseño de gráficos escalables.
+
+
 Diagramas de Venn: MD_R3_Plantilla
 (UVEG) Universidad Virtual del Estado de Guanajuato
 
