@@ -1,4 +1,98 @@
-Pagina web para estudiar las estructuras de datos más importantes en el Desarrollo de Software.
+1. NOMBRE DEL PROYECTO
+--------------------------------------------------------------------------------
+Data Structures: guía web interactiva sobre 10 de las principales estructuras de
+datos, con una interfaz de estilo tecnológico y holográfico.
+ 
+2. DESCRIPCIÓN GENERAL
+--------------------------------------------------------------------------------
+Data Structures es una aplicación web educativa que presenta, en tarjetas
+interactivas, las siguientes estructuras:
+ 
+    01. Tabla hash            06. Árbol
+    02. Lista                 07. Árbol binario
+    03. Pila                  08. Árbol binario de búsqueda
+    04. Cola                  09. Grafos
+    05. Lista enlazada        10. Montículo (heap)
+ 
+Cada tarjeta abre un panel donde el usuario descubre el contenido paso a paso
+mediante botones de texto e imagen. Su propósito es hacer más visual y ordenado
+el estudio de estos conceptos.
+ 
+Está desarrollada con HTML, CSS y JavaScript puro, sin frameworks ni servidor
+propio.
+ 
+3. ¿QUÉ HACE EL PROYECTO?
+--------------------------------------------------------------------------------
+El usuario puede:
+ 
+- Consultar la definición general de "Estructura de Datos".
+- Explorar 10 tarjetas y abrir el panel de cada una.
+- Ver qué es cada estructura, para qué sirve y cuándo se utiliza.
+- Consultar información adicional en varios temas, como LIFO, FIFO, nodos o los
+  tipos de montículo.
+- Mostrar el nombre en inglés de cada estructura al pulsar su título.
+- Cambiar las imágenes por una segunda versión al hacer clic en ellas.
+- Cerrar los paneles con el botón de cierre, la tecla Escape o un clic en el
+  fondo.
+- Regresar al inicio desde el pie de página.
+ 
+4. CARACTERÍSTICAS PRINCIPALES
+--------------------------------------------------------------------------------
+- Contenido progresivo: la información aparece cuando el usuario la solicita.
+- Paneles modales que mantienen el foco visual en un solo tema.
+- Estética holográfica con anillos giratorios, conos de luz, cuadrícula en
+  movimiento y destellos, creada con CSS.
+- Entrada escalonada de las tarjetas y efecto de escaneo al recorrerlas.
+- Efectos de pulso, destello y falla digital en las imágenes.
+- Diseño adaptable a distintos tamaños de pantalla.
+- Soporte para la preferencia de movimiento reducido del sistema.
+- Estilos de foco visibles en tarjetas y botones de texto.
+ 
+5. TECNOLOGÍAS UTILIZADAS
+--------------------------------------------------------------------------------
+- HTML5: estructura semántica, atributos data-* y etiquetas ARIA.
+- CSS3: variables, Grid, degradados, máscaras, clip-path, color-mix(),
+  animaciones y media queries.
+- JavaScript (ES6+): interactividad y manipulación del DOM.
+- Google Fonts: Orbitron y Rajdhani.
+- Emojis como iconos de las tarjetas.
+- Imágenes alojadas en servicios externos.
+ 
+6. FUNCIONAMIENTO
+--------------------------------------------------------------------------------
+El proyecto se divide en cuatro archivos:
+ 
+- index.html: encabezado, definición, tarjetas, paneles y pie de página.
+- styles.css: identidad visual, distribución y animaciones.
+- app.js: funciones que muestran textos, traducen títulos y cambian imágenes.
+  Se ejecutan mediante atributos onclick.
+- tarjetas.js: apertura y cierre de paneles y animación de imágenes.
+ 
+a) Cada tarjeta indica en data-panel el identificador del panel que le
+   corresponde.
+b) tarjetas.js detecta los clics mediante delegación de eventos, abre el panel
+   y bloquea el desplazamiento de la página.
+c) Los botones internos ejecutan funciones de app.js, que localizan el elemento
+   con querySelector y actualizan su contenido.
+d) Al pulsar una imagen, app.js cambia su origen y tarjetas.js activa la
+   animación.
+e) Variables CSS como --acento y --orden personalizan el color y el momento de
+   aparición de cada tarjeta.
+ 
+7. OBJETIVO DEL PROYECTO
+--------------------------------------------------------------------------------
+Facilitar la comprensión inicial de las estructuras de datos, que suelen
+resultar abstractas, combinando explicaciones breves, ejemplos, imágenes e
+interacción. Está dirigido a estudiantes y personas que comienzan a programar.
+ 
+8. CONOCIMIENTOS APLICADOS
+--------------------------------------------------------------------------------
+- Conceptos fundamentales de estructuras de datos.
+- Manipulación del DOM: innerHTML, setAttribute y classList.
+- Programación orientada a eventos y delegación de eventos.
+- Funciones, métodos de arreglos (forEach) y atributos data-*.
+- Separación entre estructura, estilos y comportamiento.
+- Diseño adaptable, animaciones y principios de accesibilidad.
 
 URl del proyecto oficial:
 https://data-estructures.netlify.app
