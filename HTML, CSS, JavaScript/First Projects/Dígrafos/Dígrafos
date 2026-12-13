@@ -1,3 +1,79 @@
+1. NOMBRE DEL PROYECTO
+--------------------------------------------------------------------------------
+Dígrafos: galería visual de ejemplos sobre propiedades de las relaciones
+binarias.
+ 
+2. DESCRIPCIÓN GENERAL
+--------------------------------------------------------------------------------
+Dígrafos es una página web educativa de matemáticas discretas que representa
+mediante grafos dirigidos cuatro propiedades: irreflexiva, simétrica,
+antisimétrica y transitiva. Cada ejemplo une su gráfico con los pares ordenados
+que definen la relación.
+ 
+Está desarrollada con HTML, CSS y SVG, sin JavaScript ni bibliotecas externas.
+ 
+3. ¿QUÉ HACE EL PROYECTO?
+--------------------------------------------------------------------------------
+Presenta cuatro ejemplos:
+ 
+    Irreflexiva     R = {(a,e), (e,a)}
+                    Ningún elemento tiene lazo.
+ 
+    Simétrica       R = {(a,a), (a,e), (e,a)}
+                    Cada flecha entre a y e tiene su regreso.
+ 
+    Antisimétrica   R = {(a,a), (a,e)}
+                    No hay flechas de ida y vuelta entre elementos distintos.
+ 
+    Transitiva      R = {(a,e), (e,i), (a,i)}
+                    El recorrido de a hacia i por e tiene su flecha directa.
+ 
+El usuario puede recorrer la galería y comparar la forma de cada dígrafo. Los
+ejemplos son estáticos: no permiten introducir otras relaciones.
+ 
+4. CARACTERÍSTICAS PRINCIPALES
+--------------------------------------------------------------------------------
+- Correspondencia directa entre la notación de pares ordenados y el dibujo.
+- Tarjetas con un color distintivo para cada propiedad.
+- Color propio para los vértices a, e, i.
+- Lazos, flechas rectas y curvas claramente diferenciados.
+- Galería que ajusta el número de columnas al espacio disponible.
+- Etiquetas descriptivas en los gráficos para mejorar la accesibilidad.
+ 
+5. TECNOLOGÍAS UTILIZADAS
+--------------------------------------------------------------------------------
+- HTML5: estructura semántica con header, main, figure y figcaption.
+- SVG: vértices, trazados, curvas y puntas de flecha.
+- CSS3: variables, Grid, sombras y estilos aplicados a SVG.
+- Atributos ARIA y aria-label: apoyo a la accesibilidad.
+ 
+6. FUNCIONAMIENTO
+--------------------------------------------------------------------------------
+index.html contiene los cuatro ejemplos y styles.css define su distribución y
+apariencia.
+ 
+a) Cada ejemplo es un elemento <figure> con título, dibujo SVG y relación.
+b) Los vértices se crean con círculos y texto.
+c) Las flechas y los lazos se trazan con elementos <path>.
+d) La punta de flecha se define una vez con <marker> y se reutiliza en todos
+   los dibujos.
+e) Variables CSS controlan los colores, y CSS Grid organiza las tarjetas.
+ 
+7. OBJETIVO DEL PROYECTO
+--------------------------------------------------------------------------------
+Facilitar la identificación visual de las propiedades de una relación, para
+pasar de la notación formal a una representación más intuitiva.
+ 
+8. CONOCIMIENTOS APLICADOS
+--------------------------------------------------------------------------------
+- Relaciones binarias, pares ordenados y grafos dirigidos.
+- Propiedades irreflexiva, simétrica, antisimétrica y transitiva.
+- Dibujo vectorial con SVG: coordenadas, curvas y marcadores.
+- HTML semántico y accesibilidad básica.
+- Maquetación adaptable con CSS Grid.
+- Variables CSS y reutilización de estilos.
+
+
 MD_Reto7_Evan_González
 UVEG (Universidad Virtual del Estado de Guanajuato)
 
