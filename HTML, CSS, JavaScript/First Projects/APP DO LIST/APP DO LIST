@@ -81,23 +81,7 @@ y conservar datos.
   operadores ternarios.
 - Fechas e internacionalización: Date y toLocaleDateString.
 - Maquetación: Flexbox y variables CSS.
- 
-9. POSIBLES MEJORAS
---------------------------------------------------------------------------------
-Correcciones técnicas:
-- Insertar el texto de las tareas con textContent para evitar que se interprete
-  como HTML.
-- Validar que el elemento pulsado sea un icono, para evitar errores al hacer
-  clic en el texto o en la fila.
-- Impedir tareas compuestas solo por espacios mediante trim().
-- Sustituir los id repetidos por clases y atributos data-*.
-- Unificar la lógica duplicada del botón y la tecla Enter.
- 
-Nuevas funcionalidades y experiencia de usuario:
-- Edición de tareas, filtros, fechas límite y prioridades.
-- Nombre de usuario configurable.
-- Diseño adaptable con media queries y altura flexible para listas largas.
-- Botones accesibles con etiquetas para teclado y lectores de pantalla.
+
 
 URL del proyecto:
 https://tareas-eugv.netlify.app/
