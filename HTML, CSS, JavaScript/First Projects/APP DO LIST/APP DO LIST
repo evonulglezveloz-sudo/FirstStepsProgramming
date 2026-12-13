@@ -1,4 +1,103 @@
-App para agregar tareas.
+1. NOMBRE DEL PROYECTO
+--------------------------------------------------------------------------------
+APP DO LIST: aplicación web de lista de tareas orientada a organizar pendientes
+y dar seguimiento a metas diarias.
+  
+2. DESCRIPCIÓN GENERAL
+--------------------------------------------------------------------------------
+APP DO LIST es una aplicación web del lado del cliente para registrar tareas,
+marcarlas como realizadas y eliminarlas desde una interfaz sencilla de tema
+oscuro con acentos azules.
+ 
+Está desarrollada con HTML, CSS y JavaScript puro, sin frameworks ni servidor
+propio. La información se guarda en el navegador mediante localStorage, por lo
+que la lista se conserva al recargar la página o volver a abrirla en el mismo
+navegador.
+ 
+3. ¿QUÉ HACE EL PROYECTO?
+--------------------------------------------------------------------------------
+- Muestra la fecha actual en español de México, con día de la semana, número y
+  mes abreviado.
+- Presenta un saludo personalizado y un mensaje motivacional.
+- Permite agregar tareas con la tecla Enter o con el botón "+", y limpia el
+  campo después.
+- Permite marcar y desmarcar tareas, cambiando el icono y tachando el texto.
+- Permite eliminar tareas con el icono de papelera.
+- Conserva los cambios y reconstruye la lista al cargar la página.
+ 
+4. CARACTERÍSTICAS PRINCIPALES
+--------------------------------------------------------------------------------
+- Persistencia local sin necesidad de base de datos ni cuentas de usuario.
+- Actualización inmediata de la interfaz, sin recargar la página.
+- Borrado lógico: una tarea eliminada desaparece de la pantalla y queda marcada
+  como "eliminado" en los datos.
+- Identidad visual coherente mediante variables CSS, degradados y bordes
+  redondeados.
+- Retroalimentación visual al pasar el cursor sobre los iconos.
+ 
+5. TECNOLOGÍAS UTILIZADAS
+--------------------------------------------------------------------------------
+- HTML5: estructura de la interfaz.
+- CSS3: variables, Flexbox, degradados, pseudoclases y diseño visual.
+- JavaScript (ES6+): lógica, eventos y manipulación del DOM.
+- Web Storage API: persistencia con localStorage.
+- Font Awesome 5.15.4: iconos de agregar, completar y eliminar.
+- Google Fonts (Prompt): tipografía.
+ 
+6. FUNCIONAMIENTO
+--------------------------------------------------------------------------------
+index.html define el encabezado, el campo de captura y una lista vacía.
+styles.css controla la apariencia y app.js gestiona los datos y el
+comportamiento.
+ 
+Cada tarea se representa como un objeto:
+ 
+    { nombre: "Estudiar", id: 0, realizado: false, eliminado: false }
+ 
+a) Al iniciar, el script lee la clave "TODO" de localStorage. Si hay datos, los
+   convierte con JSON.parse y dibuja las tareas no eliminadas.
+b) Al agregar una tarea, la función agregarTarea() la inserta en el DOM, se
+   añade al arreglo LIST y este se guarda con JSON.stringify.
+c) Un único listener en la lista detecta, mediante delegación de eventos, si se
+   pulsó el icono de completar o el de eliminar.
+d) El id de cada tarea coincide con su posición en el arreglo, lo que permite
+   actualizarla directamente. Después se guarda el nuevo estado.
+ 
+7. OBJETIVO DEL PROYECTO
+--------------------------------------------------------------------------------
+Ofrecer una herramienta ligera para organizar actividades y visualizar el
+avance, evitando olvidos y sin requerir registro. También demuestra el ciclo
+completo de una aplicación interactiva: capturar, mostrar, modificar, eliminar
+y conservar datos.
+ 
+8. CONOCIMIENTOS APLICADOS
+--------------------------------------------------------------------------------
+- Manipulación del DOM: querySelector, insertAdjacentHTML, classList y
+  removeChild.
+- Programación orientada a eventos: click, keyup y delegación de eventos.
+- Estructuras de datos: arreglos de objetos para modelar el estado.
+- Persistencia y serialización: localStorage y JSON.
+- JavaScript moderno: const, let, funciones flecha, template literals y
+  operadores ternarios.
+- Fechas e internacionalización: Date y toLocaleDateString.
+- Maquetación: Flexbox y variables CSS.
+ 
+9. POSIBLES MEJORAS
+--------------------------------------------------------------------------------
+Correcciones técnicas:
+- Insertar el texto de las tareas con textContent para evitar que se interprete
+  como HTML.
+- Validar que el elemento pulsado sea un icono, para evitar errores al hacer
+  clic en el texto o en la fila.
+- Impedir tareas compuestas solo por espacios mediante trim().
+- Sustituir los id repetidos por clases y atributos data-*.
+- Unificar la lógica duplicada del botón y la tecla Enter.
+ 
+Nuevas funcionalidades y experiencia de usuario:
+- Edición de tareas, filtros, fechas límite y prioridades.
+- Nombre de usuario configurable.
+- Diseño adaptable con media queries y altura flexible para listas largas.
+- Botones accesibles con etiquetas para teclado y lectores de pantalla.
 
 URL del proyecto:
 https://tareas-eugv.netlify.app/
