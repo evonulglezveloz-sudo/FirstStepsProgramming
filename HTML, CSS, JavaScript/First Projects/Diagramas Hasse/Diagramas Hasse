@@ -1,3 +1,82 @@
+1. NOMBRE DEL PROYECTO
+--------------------------------------------------------------------------------
+Diagramas de Hasse: guía visual que muestra paso a paso cómo transformar el
+dígrafo de una relación de orden parcial en su diagrama de Hasse.
+ 
+2. DESCRIPCIÓN GENERAL
+--------------------------------------------------------------------------------
+Diagramas de Hasse es una página web educativa de matemáticas discretas que
+resuelve el siguiente ejercicio:
+ 
+    Conjunto:  A = {a, b, c, d, e}
+    Relación:  R = {(a,a), (a,c), (a,d), (a,e), (b,b), (b,c), (b,d),
+                    (b,e), (c,c), (c,d), (c,e), (d,d), (e,e)}
+ 
+El procedimiento se presenta en seis tarjetas numeradas, cada una con una
+instrucción, un gráfico y una explicación. Está desarrollada con HTML, CSS y
+SVG, sin JavaScript ni bibliotecas externas.
+ 
+3. ¿QUÉ HACE EL PROYECTO?
+--------------------------------------------------------------------------------
+El usuario puede leer el desarrollo completo y comparar visualmente cómo cambia
+el grafo en cada etapa:
+ 
+    Paso 1: representar la relación como dígrafo (5 lazos y 8 flechas).
+    Paso 2: eliminar los lazos de la propiedad reflexiva.
+    Paso 3: eliminar las aristas que se deducen por transitividad.
+    Paso 4: redibujar el grafo con las aristas apuntando hacia arriba.
+    Paso 5: quitar la dirección de las flechas.
+    Paso 6: convertir los vértices en puntos y obtener el diagrama final.
+ 
+El resultado conserva las relaciones de cobertura (a,c), (b,c), (c,d) y (c,e).
+Se trata de una presentación estática: no permite introducir otras relaciones.
+ 
+4. CARACTERÍSTICAS PRINCIPALES
+--------------------------------------------------------------------------------
+- Secuencia didáctica clara, desde el dígrafo completo hasta el resultado.
+- Gráficos vectoriales que se escalan sin perder nitidez.
+- Color propio para cada vértice, que facilita seguirlo entre pasos.
+- Tarjeta final diferenciada visualmente.
+- Cuadrícula que ajusta el número de columnas al espacio disponible.
+- Descripciones accesibles en los gráficos de cada paso.
+ 
+5. TECNOLOGÍAS UTILIZADAS
+--------------------------------------------------------------------------------
+- HTML5: estructura semántica de la página.
+- SVG: vértices, lazos, flechas, aristas y etiquetas.
+- CSS3: variables, Grid, Flexbox, sombras y estilos aplicados a SVG.
+- Atributos ARIA y aria-label: apoyo a la accesibilidad.
+ 
+6. FUNCIONAMIENTO
+--------------------------------------------------------------------------------
+index.html contiene el encabezado, los datos del problema y los seis pasos.
+styles.css define la distribución y la apariencia.
+ 
+a) Cada paso es un elemento <article> con número, instrucción, dibujo SVG y
+   explicación.
+b) Los vértices se dibujan con círculos y texto; las conexiones, con trazados
+   <path> y curvas para los lazos.
+c) La punta de flecha se define una sola vez mediante <marker> y se reutiliza
+   en los trazados.
+d) Las clases CSS asignan el color de cada vértice, flecha y arista.
+e) CSS Grid organiza las tarjetas según el ancho de la pantalla.
+ 
+7. OBJETIVO DEL PROYECTO
+--------------------------------------------------------------------------------
+Facilitar la comprensión de cómo se construye un diagrama de Hasse, mostrando
+qué información se elimina en cada etapa y por qué puede sobreentenderse.
+ 
+8. CONOCIMIENTOS APLICADOS
+--------------------------------------------------------------------------------
+- Relaciones binarias, dígrafos y orden parcial.
+- Propiedades reflexiva y transitiva.
+- Dibujo vectorial con SVG: coordenadas, curvas y marcadores.
+- HTML semántico.
+- Maquetación adaptable con CSS Grid y Flexbox.
+- Variables CSS y reutilización de estilos.
+- Representación visual de conceptos abstractos.
+
+
 MD_Reto7_Evan_González
 UVEG (Universidad Virtual del Estado de Guanajuato)
 
