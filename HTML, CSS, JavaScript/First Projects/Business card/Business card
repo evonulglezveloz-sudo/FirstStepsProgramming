@@ -1,2 +1,68 @@
+1. NOMBRE DEL PROYECTO
+--------------------------------------------------------------------------------
+Business Card (E.U.G.V.): tarjeta de presentación digital que reúne la identidad
+profesional, la formación y los datos de contacto de su autor.
+ 
+2. DESCRIPCIÓN GENERAL
+--------------------------------------------------------------------------------
+Business Card es una página web estática con el nombre, perfil, correo,
+ubicación y fotografía de Evan González, organizados en una tarjeta de dos
+columnas.
+ 
+Está desarrollada únicamente con HTML y CSS, sin JavaScript, frameworks ni
+servidor propio. Su contenido está en inglés.
+ 
+3. ¿QUÉ HACE EL PROYECTO?
+--------------------------------------------------------------------------------
+- Presenta el nombre y el título profesional.
+- Indica la formación: estudiante de primer semestre de Ingeniería en
+  Desarrollo de Software.
+- Muestra el correo electrónico y la ubicación.
+- Muestra un retrato junto a la información.
+- Reacciona al pasar el cursor, desplazando la tarjeta y reforzando su sombra.
+- Reorganiza el contenido en una columna en pantallas de 400 px o menos.
+ 
+4. CARACTERÍSTICAS PRINCIPALES
+--------------------------------------------------------------------------------
+- Diseño limpio con jerarquía visual clara.
+- Distribución en proporción 2:1 entre información y fotografía.
+- Imagen adaptada a su columna sin deformarse, mediante object-fit.
+- Efecto de interacción suave creado solo con CSS.
+- Contraste entre el fondo gris verdoso y la tarjeta gris claro.
+- Ancho flexible entre 300 y 600 px.
+ 
+5. TECNOLOGÍAS UTILIZADAS
+--------------------------------------------------------------------------------
+- HTML5: estructura y contenido.
+- CSS3: Grid, Flexbox, transiciones, sombras, pseudoclases y media queries.
+- Fuentes del sistema: Arial, Helvetica o sans-serif.
+- Imagen WebP alojada en un servicio externo.
+ 
+6. FUNCIONAMIENTO
+--------------------------------------------------------------------------------
+index.html define un contenedor principal (.card) con dos bloques:
+ 
+- .info: nombre, título, descripción y contactos.
+- .portrait: fotografía.
+ 
+styles.css centra la tarjeta mediante Flexbox y reparte sus dos bloques con CSS
+Grid. El selector :hover, combinado con transition, produce la animación. Una
+media query cambia la cuadrícula a una sola columna en pantallas pequeñas.
+ 
+7. OBJETIVO DEL PROYECTO
+--------------------------------------------------------------------------------
+Ofrecer una presentación personal breve y visual que pueda compartirse como
+página web o formar parte de un portafolio, facilitando conocer al autor y
+contactarlo.
+ 
+8. CONOCIMIENTOS APLICADOS
+--------------------------------------------------------------------------------
+- Estructuración de contenido con HTML.
+- Modelo de caja: márgenes, relleno, bordes y sombras.
+- Maquetación con CSS Grid y Flexbox.
+- Diseño adaptable con media queries y límites de ancho.
+- Tratamiento de imágenes con object-fit.
+- Transiciones, transformaciones y estados de interacción.
+
 URL de este proyecto:
 https://bc-1semester.netlify.app
