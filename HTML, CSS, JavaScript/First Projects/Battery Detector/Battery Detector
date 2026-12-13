@@ -1,4 +1,85 @@
-Detector de bateria del dispositivo
+1. NOMBRE DEL PROYECTO
+--------------------------------------------------------------------------------
+Battery Detector: indicador web que muestra de forma visual el nivel y el estado
+de carga de la batería del dispositivo.
+  
+2. DESCRIPCIÓN GENERAL
+--------------------------------------------------------------------------------
+Battery Detector es una aplicación web del lado del cliente que consulta la
+información de la batería mediante la Battery Status API del navegador y la
+representa en una tarjeta de tema oscuro, con el porcentaje numérico y una
+batería gráfica cuyo relleno y color cambian según el nivel.
+ 
+Está desarrollada con HTML, CSS y JavaScript puro, sin frameworks ni servidor
+propio.
+ 
+3. ¿QUÉ HACE EL PROYECTO?
+--------------------------------------------------------------------------------
+No requiere que el usuario introduzca datos: basta con abrir la página en un
+navegador compatible.
+ 
+- Muestra el porcentaje de batería del dispositivo.
+- Ajusta la altura del líquido de la batería gráfica según ese porcentaje.
+- Cambia el color del líquido según el rango:
+    Rojo:     0 a 20 %
+    Naranja:  21 a 48 %
+    Amarillo: 49 a 80 %
+    Verde:    81 a 100 %
+- Indica el estado con los mensajes "Battery Full" (al 100 %), "Low Charge"
+  (20 % o menos sin cargar) o "Charging ..." (mientras carga).
+- Actualiza la información al conectar o desconectar el cargador.
+ 
+4. CARACTERÍSTICAS PRINCIPALES
+--------------------------------------------------------------------------------
+- Lectura de datos reales del dispositivo, en lugar de valores simulados.
+- Batería construida con HTML y CSS, sin imágenes.
+- Código de colores para identificar el nivel de un vistazo.
+- Indicadores de estado con degradados y animación de resplandor.
+- Transición suave en los cambios del relleno.
+- Tarjeta centrada en pantalla, con textos de interfaz en inglés.
+ 
+5. TECNOLOGÍAS UTILIZADAS
+--------------------------------------------------------------------------------
+- HTML5: estructura de la tarjeta.
+- CSS3: variables, Grid, Flexbox, degradados, sombras, pseudoelementos,
+  transiciones y animaciones.
+- JavaScript (ES6+): lógica y actualización de la interfaz.
+- Battery Status API: nivel y estado de carga.
+- Remix Icon 2.5.0: iconos de estado.
+- Google Fonts (Ubuntu): tipografía solicitada.
+ 
+Compatibilidad: la Battery Status API funciona en navegadores basados en
+Chromium, como Chrome, Edge y Opera. Firefox y Safari no la admiten.
+ 
+6. FUNCIONAMIENTO
+--------------------------------------------------------------------------------
+index.html define la tarjeta, styles.css le da su apariencia y script.js la
+conecta con los datos de la batería.
+ 
+a) initBattery() selecciona el líquido, el texto de estado y el porcentaje.
+b) navigator.getBattery() devuelve una promesa que entrega el objeto de batería.
+c) updateBattery() convierte el nivel (de 0 a 1) en porcentaje y actualiza el
+   texto, la altura y el color del líquido.
+d) Las propiedades level y charging determinan el mensaje de estado.
+e) El evento chargingchange vuelve a ejecutar la actualización al conectar o
+   desconectar el cargador.
+ 
+7. OBJETIVO DEL PROYECTO
+--------------------------------------------------------------------------------
+Presentar el estado de la batería de forma clara y atractiva, y demostrar cómo
+una página web puede consumir información del dispositivo y traducirla en una
+interfaz visual.
+ 
+8. CONOCIMIENTOS APLICADOS
+--------------------------------------------------------------------------------
+- Consumo de APIs del navegador.
+- Programación asíncrona con promesas.
+- Manejo de eventos.
+- Manipulación del DOM: querySelector, innerHTML, style y classList.
+- Lógica condicional para clasificar estados y rangos.
+- Template literals y funciones flecha.
+- Maquetación y efectos visuales con CSS.
+
 
 URL del proyecto:
 https://battery-eugv.netlify.app
