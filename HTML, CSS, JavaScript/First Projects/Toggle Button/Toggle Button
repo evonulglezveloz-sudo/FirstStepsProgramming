@@ -1,4 +1,86 @@
-Botón de alternancia: cambia día a noche y noche a día.
+1. NOMBRE DEL PROYECTO
+--------------------------------------------------------------------------------
+Toggle button (Dark Mode): interruptor animado para alternar entre un modo claro
+y un modo oscuro, construido únicamente con HTML y CSS.
+ 
+2. DESCRIPCIÓN GENERAL
+--------------------------------------------------------------------------------
+Toggle button es un componente de interfaz que simula el interruptor de modo
+oscuro de una aplicación. Consiste en un control deslizante en forma de píldora
+con un botón circular en su interior, que se desplaza de un extremo al otro y
+cambia de un sol amarillo a una luna blanca. Al mismo tiempo, la pantalla pasa
+de un fondo blanco a uno gris oscuro.
+ 
+Está desarrollado sin JavaScript, ni bibliotecas ni frameworks: toda la lógica
+de cambio de estado se resuelve con CSS.
+ 
+3. ¿QUÉ HACE EL PROYECTO?
+--------------------------------------------------------------------------------
+- Muestra un interruptor centrado en la pantalla, inicialmente en modo claro.
+- Al hacer clic sobre él, activa el modo oscuro: el botón se desliza hacia la
+  derecha, el sol sale y entra la luna.
+- Cambia el color del fondo de la página, de la pista del interruptor, del
+  botón circular y de sus sombras.
+- Al volver a hacer clic, regresa al modo claro con la animación inversa.
+- Mientras se mantiene pulsado, el botón circular se ensancha, como un efecto
+  elástico.
+ 
+El interruptor demuestra el efecto visual por sí mismo: no modifica otros
+elementos de una página ni recuerda la elección al recargar.
+ 
+4. CARACTERÍSTICAS PRINCIPALES
+--------------------------------------------------------------------------------
+- Funcionamiento sin JavaScript.
+- Transiciones suaves de 0,5 segundos en todos los cambios.
+- Iconos vectoriales SVG integrados en el HTML, sin imágenes externas.
+- Intercambio animado de iconos: uno sube o baja mientras se desvanece y el
+  otro aparece.
+- Efecto de relieve (neumorfismo) logrado con sombras interiores y exteriores.
+- Paleta clara (blanco y gris perla) y paleta oscura (grises casi negros).
+- Simetría en las posiciones del botón: ambos extremos conservan el mismo margen.
+ 
+5. TECNOLOGÍAS UTILIZADAS
+--------------------------------------------------------------------------------
+- HTML5: estructura mínima con un campo de casilla y una etiqueta.
+- CSS3: selector :checked, combinador de hermano adyacente (+), transiciones,
+  transformaciones, posicionamiento absoluto, Flexbox y sombras.
+- SVG en línea: iconos de sol y luna.
+ 
+6. FUNCIONAMIENTO
+--------------------------------------------------------------------------------
+El proyecto se basa en una técnica conocida como "checkbox hack":
+ 
+a) Una casilla de verificación oculta (#toggle) guarda el estado del
+   interruptor: marcada equivale a modo oscuro.
+b) Una etiqueta (label for="toggle") envuelve el dibujo. Al hacer clic en
+   cualquier parte de ella, se marca o desmarca la casilla sin necesidad de
+   JavaScript.
+c) La casilla precede al contenedor .display en el HTML, de modo que el
+   selector input:checked + .display permite cambiar en CSS el fondo y los
+   elementos interiores cuando está marcada.
+d) El botón circular (.circle) se posiciona de forma absoluta: a la izquierda
+   por defecto y a la derecha cuando la casilla está marcada.
+e) Los iconos están superpuestos en el botón. Cada uno cambia su opacidad y su
+   desplazamiento vertical para que uno entre mientras el otro sale.
+f) La regla label:active .circle amplía el ancho del botón mientras se pulsa.
+g) La regla universal "transition: 0.5s" anima todos los cambios.
+ 
+7. OBJETIVO DEL PROYECTO
+--------------------------------------------------------------------------------
+Mostrar cómo crear un control atractivo e interactivo usando solo las
+capacidades de CSS, y servir como base para un selector de tema claro u oscuro
+reutilizable en una página web.
+ 
+8. CONOCIMIENTOS APLICADOS
+--------------------------------------------------------------------------------
+- Selectores avanzados: pseudoclase :checked y combinadores.
+- Animaciones y transiciones con CSS.
+- Posicionamiento absoluto y centrado con transform.
+- Maquetación con Flexbox.
+- Diseño visual con sombras, bordes redondeados y paletas de color.
+- Uso de SVG en línea con color heredado mediante currentColor.
+- Relación entre label y campos de formulario.
+- Diseño de componentes de interfaz y microinteracciones.
 
 URL de este proyecto:
 https://toggle-button-eugv.netlify.app
