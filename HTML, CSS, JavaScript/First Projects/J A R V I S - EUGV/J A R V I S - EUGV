@@ -1,4 +1,94 @@
-Animación de un J A R V I S de Iron Man
+1. NOMBRE DEL PROYECTO
+--------------------------------------------------------------------------------
+J A R V I S - Virtual Assistant - EUGV: interfaz web de un asistente virtual
+con estética futurista, inspirada en las películas de Iron Man.
+ 
+2. DESCRIPCIÓN GENERAL
+--------------------------------------------------------------------------------
+JARVIS es la pantalla de inicio y de interacción de un asistente virtual. Su
+diseño reproduce una interfaz tipo HUD (pantalla de datos superpuesta) con una
+paleta de azules cian, un disco holográfico central, una cuadrícula técnica de
+fondo y acentos dorados.
+ 
+La página presenta al asistente con una animación, su nombre y un mensaje de
+bienvenida, y ofrece un botón central, "Click para hablar", para iniciar la
+interacción. Está desarrollada con HTML, CSS y JavaScript, sin frameworks.
+ 
+3. ¿QUÉ HACE EL PROYECTO?
+--------------------------------------------------------------------------------
+- Muestra una animación (eugv.gif) dentro de un marco circular con aspecto
+  holográfico y un cono de luz proyectado.
+- Presenta el título "J A R V I S" y el mensaje "Soy JARVIS, asistente virtual.
+  EUGV", este último con efecto de escritura.
+- Ofrece el botón "Click para hablar", que aparece al terminar la animación
+  inicial.
+- Cambia el aspecto del botón al pasar el cursor, al pulsarlo y al enfocarlo con
+  el teclado.
+- Cuando el asistente entra en modo de escucha, app.js añade la clase
+  .listening al botón y su indicador pasa de cian a rojo con un pulso más
+  rápido.
+- Incluye un icono de pestaña (avatar.png).
+ 
+4. CARACTERÍSTICAS PRINCIPALES
+--------------------------------------------------------------------------------
+- Secuencia de entrada escalonada: imagen, título, mensaje y botón aparecen
+  uno tras otro.
+- Efectos visuales hechos con CSS: degradados cónicos, máscaras, líneas de
+  escaneo, viñeta y resplandores.
+- Paleta definida con variables CSS.
+- Tipografías Orbitron (títulos y botón) y Roboto Mono (texto).
+- Diseño adaptable a móviles, tabletas, escritorio, televisores y móviles en
+  horizontal.
+- Respeto de las zonas seguras de los dispositivos con pantalla recortada.
+- Botón de tamaño cómodo en pantallas táctiles.
+- Efectos de hover solo en dispositivos con puntero.
+- Soporte para la preferencia de movimiento reducido del sistema.
+ 
+5. TECNOLOGÍAS UTILIZADAS
+--------------------------------------------------------------------------------
+- HTML5: estructura de la pantalla principal.
+- CSS3: variables, Flexbox, Grid, clamp(), conic-gradient, máscaras, clip-path,
+  animaciones con @keyframes y media queries.
+- JavaScript: lógica de la interacción, cargada desde app.js.
+- Google Fonts: Orbitron y Roboto Mono.
+- Font Awesome 5.15.3: biblioteca de iconos incluida en la página.
+- Imágenes: eugv.gif y avatar.png.
+ 
+6. FUNCIONAMIENTO
+--------------------------------------------------------------------------------
+El proyecto se organiza en tres archivos:
+ 
+- index2.html: estructura de la pantalla.
+- styles2.css: apariencia, animaciones y adaptación a distintos dispositivos.
+- app.js: lógica de interacción, cargada al final del documento.
+ 
+a) La sección .main centra el contenido y contiene dos bloques:
+   .image-container (imagen, título y mensaje) y .input (botón).
+b) Una variable CSS (--boot) fija la duración de la secuencia inicial. Cada
+   elemento retrasa su animación según ese valor para aparecer en orden.
+c) El tamaño del disco central se calcula con una variable (--hud) que depende
+   del ancho y la altura de la ventana.
+d) El botón .talk cambia de estado mediante pseudoclases (:hover, :active,
+   :focus-visible) y la clase .listening.
+e) Las media queries reorganizan el contenido en móviles, tabletas, pantallas
+   grandes y orientación horizontal.
+ 
+7. OBJETIVO DEL PROYECTO
+--------------------------------------------------------------------------------
+Ofrecer una interfaz atractiva, clara y adaptable para un asistente virtual,
+que presente al asistente con una identidad visual propia y facilite iniciar la
+interacción con un solo botón.
+ 
+8. CONOCIMIENTOS APLICADOS
+--------------------------------------------------------------------------------
+- Estructura semántica de una página con HTML.
+- Diseño de interfaces con una identidad visual coherente.
+- Animaciones CSS coordinadas mediante retrasos y variables.
+- Diseño adaptable con unidades relativas, clamp() y media queries.
+- Efectos avanzados con degradados, máscaras y recortes.
+- Atención a la accesibilidad: foco visible, movimiento reducido y tamaño
+  táctil.
+- Separación entre estructura, estilos y comportamiento.
 
 URL del proyecto:
 https://jarvis-eugv.netlify.app
