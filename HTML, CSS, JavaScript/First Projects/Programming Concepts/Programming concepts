@@ -1,4 +1,157 @@
-Aprende y/o repasa los conceptos de programación más importantes.
+1. NOMBRE DEL PROYECTO
+--------------------------------------------------------------------------------
+Programming Concepts (Aprende Conceptos de Programación): plataforma web
+interactiva para estudiar 137 conceptos fundamentales de programación y ponerse
+a prueba con un examen que se califica de forma automática.
+ 
+2. DESCRIPCIÓN GENERAL
+--------------------------------------------------------------------------------
+Programming Concepts es una aplicación web educativa formada por tres páginas
+conectadas entre sí:
+ 
+    1. Página de inicio (index.html): presenta el proyecto, explica qué es la
+       programación y por qué conviene dominar sus fundamentos.
+    2. Glosario interactivo (concept.html): reúne 137 conceptos organizados
+       alfabéticamente, cada uno con su imagen y su definición.
+    3. Examen (formulario.html): evalúa lo aprendido con 137 preguntas, una por
+       cada concepto, y califica el resultado al instante.
+ 
+Su propósito es que quien comienza en el desarrollo de software aprenda el
+vocabulario esencial de forma ordenada y verifique de inmediato qué conceptos
+domina y cuáles necesita repasar.
+ 
+Está desarrollada únicamente con HTML, CSS y JavaScript, sin frameworks,
+bibliotecas ni servidor propio. Su interfaz usa una estética de "unidad de
+control": fondo azul petróleo, líneas cian, paneles de esquinas cortadas y
+acentos lima y ámbar.
+ 
+3. ¿QUÉ HACE EL PROYECTO?
+--------------------------------------------------------------------------------
+Página de inicio
+- Presenta el proyecto, la definición de programación y seis beneficios de
+  aprender los fundamentos: pensamiento lógico, comprensión de cualquier
+  lenguaje, código de calidad, detección de errores, adaptación a nuevas
+  tecnologías y resolución de problemas reales.
+- Incluye un botón "Descubrelo" que abre el glosario en una pestaña nueva.
+ 
+Glosario de conceptos
+- Muestra una barra con las 26 letras del abecedario y, al elegir una, solo los
+  conceptos que empiezan con ella (la letra A está activa al abrir la página).
+- Cada concepto se presenta con su nombre y una imagen en forma de botón; al
+  pulsarla aparece la definición debajo.
+- Resalta la letra activa e indica su estado a los lectores de pantalla.
+- En celulares, centra la letra elegida en la barra y regresa al inicio de la
+  lista si el usuario ya había bajado en la página.
+- Ofrece un acceso al examen.
+ 
+Examen
+- Solicita el nombre del estudiante (obligatorio) y propone la fecha de hoy.
+- Organiza las 137 preguntas por letra, con un menú de navegación fijo.
+- Muestra un contador de preguntas respondidas ("Respondidas: X de 137") y marca
+  las letras que ya se completaron.
+- Combina cuatro tipos de pregunta:
+      55 de opción múltiple (elegir la definición correcta entre cuatro)
+      28 de lista desplegable (elegir el concepto que corresponde a una
+         definición)
+      27 de verdadero o falso (juzgar si una definición corresponde a un
+         concepto)
+      27 de respuesta escrita (escribir el concepto, con sugerencias)
+- Al pulsar "Calificar examen" muestra el puntaje, el porcentaje y un mensaje
+  según el nivel alcanzado.
+- Indica en cada pregunta si fue correcta o incorrecta y repite la explicación.
+- Marca el menú en rojo o verde para señalar las letras con errores y las que
+  salieron perfectas.
+- Permite borrar todas las respuestas y empezar de nuevo.
+ 
+4. CARACTERÍSTICAS PRINCIPALES
+--------------------------------------------------------------------------------
+- Cobertura amplia: 137 conceptos distribuidos en las 26 letras, desde algoritmos,
+  bucles, variables y funciones hasta Git, APIs, bases de datos, seguridad,
+  nube, DevOps y aprendizaje automático.
+- Aprendizaje por etapas: leer, consultar el glosario y evaluarse.
+- Evaluación variada, con cuatro formatos de pregunta.
+- Calificación tolerante: en las respuestas escritas ignora mayúsculas, acentos,
+  espacios y signos, y acepta variantes del nombre (por ejemplo, "Clean Code" o
+  "Código limpio").
+- Retroalimentación inmediata con la definición correcta de cada concepto.
+- Seguimiento visual del avance por letra.
+- Identidad visual coherente en las tres páginas.
+- Diseño adaptable a celulares, tabletas, laptops, monitores grandes y móviles en
+  horizontal.
+- Cuidado de la accesibilidad: roles ARIA, foco visible, etiquetas asociadas a
+  cada campo y respeto de la preferencia de movimiento reducido.
+ 
+5. TECNOLOGÍAS UTILIZADAS
+--------------------------------------------------------------------------------
+- HTML5: estructura semántica con header, section, article, nav, form, fieldset,
+  legend, label, datalist y atributos data-* y ARIA.
+- CSS3: variables, Grid, Flexbox, clip-path, degradados, pseudoelementos,
+  selector :has(), posición sticky, animaciones y media queries.
+- JavaScript (ES6+): lógica del glosario y del examen, sin dependencias.
+- Web APIs del navegador: DOM, FormData, matchMedia y scrollIntoView.
+- Google Fonts: Rajdhani.
+- Imágenes ilustrativas enlazadas desde servicios externos.
+ 
+6. FUNCIONAMIENTO
+--------------------------------------------------------------------------------
+Estructura de archivos:
+ 
+    index.html             página de inicio
+    concept.html           glosario por letras
+    formulario.html        examen (incluye su propio script)
+    script.js              definiciones y navegación por letras del glosario
+    css/index.css          estilos de la página de inicio
+    css/concept-prog.css   estilos del glosario
+    css/formulario.css     estilos del examen
+ 
+Glosario (concept.html y script.js)
+a) Los conceptos se agrupan en contenedores .grupo-letra, uno por letra.
+b) Cada botón de letra guarda su valor en data-letra. Al pulsarlo,
+   mostrarConceptosDeLetra() activa el grupo correspondiente y desactiva los
+   demás con classList.toggle.
+c) Cada imagen-botón llama a una función propia (por ejemplo,
+   descripcionConceptoApi()), que localiza el párrafo de su concepto con
+   querySelector y escribe allí la definición.
+ 
+Examen (formulario.html)
+a) Un objeto RESPUESTAS guarda, por pregunta: el tipo, la respuesta correcta, la
+   explicación y la letra a la que pertenece.
+b) Un único formulario reúne todas las respuestas; al enviarlo, se cancela el
+   comportamiento por defecto y se ejecuta calificarExamen().
+c) calificarExamen() recorre el objeto con FormData, compara cada respuesta y
+   marca el bloque como correcto o incorrecto. En las preguntas escritas aplica
+   normalizarTexto(), que usa normalize("NFD") para eliminar acentos.
+d) Se acumulan los aciertos y los errores por letra, se calcula el porcentaje y
+   se elige el mensaje: 100 % perfecto, 80 % o más muy bien, 60 % o más buen
+   camino y menos de 60 % repaso.
+e) Los eventos input y change actualizan el contador y las letras completas.
+f) El evento reset limpia las marcas y restablece la fecha y el menú.
+ 
+Entre páginas: inicio → glosario → examen, mediante enlaces.
+ 
+7. OBJETIVO DEL PROYECTO
+--------------------------------------------------------------------------------
+Resolver una dificultad común al comenzar en programación: el vocabulario
+técnico es amplio y suele aprenderse de forma desordenada. El proyecto lo reúne
+en un solo lugar, con definiciones breves y claras, y añade una evaluación para
+convertir la lectura en práctica activa y detectar los temas que requieren
+repaso.
+ 
+8. CONOCIMIENTOS APLICADOS
+--------------------------------------------------------------------------------
+- Conceptos de programación y desarrollo de software (los 137 del glosario).
+- Maquetación semántica con HTML y formularios completos con distintos tipos de
+  control.
+- Manipulación del DOM: querySelector, classList, dataset, innerHTML,
+  setAttribute y textContent.
+- Programación orientada a eventos: click, input, change, submit y reset.
+- Estructuras de datos de JavaScript: objetos como tablas de consulta,
+  arreglos y métodos como forEach, some y Object.keys.
+- Procesamiento de texto: normalización y comparación de cadenas.
+- Lógica condicional para calificar y clasificar resultados.
+- Diseño de interfaces con CSS avanzado y una identidad visual consistente.
+- Diseño adaptable, accesibilidad y experiencia de usuario.
+- Organización de un proyecto con varias páginas, scripts y hojas de estilo.
 
 URL de este proyecto:
 https://concept-program-eugv.netlify.app
