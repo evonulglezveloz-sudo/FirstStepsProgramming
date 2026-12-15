@@ -1,4 +1,113 @@
-Pagina web sobre un COFFEE SHOP
+1. NOMBRE DEL PROYECTO
+--------------------------------------------------------------------------------
+Web-Site-Coffee (EUGV Coffee / Baristas): maqueta de una página de inicio para
+una tienda de café en línea, desarrollada con HTML y CSS.
+ 
+2. DESCRIPCIÓN GENERAL
+--------------------------------------------------------------------------------
+Web-Site-Coffee es una página web de una sola vista que reproduce la estructura
+y el diseño de una tienda de café profesional: encabezado con datos de
+contacto, carrito y búsqueda, un banner principal, ventajas del servicio,
+categorías, catálogo de productos, galería de imágenes, ofertas especiales,
+blog y pie de página con boletín informativo.
+ 
+Es un proyecto de maquetación (diseño del lado del cliente): construye la
+interfaz completa de un comercio electrónico, pero no incluye JavaScript ni
+servidor, por lo que sus botones y formularios no ejecutan acciones todavía.
+Está desarrollado únicamente con HTML5 y CSS3.
+ 
+3. ¿QUÉ HACE EL PROYECTO?
+--------------------------------------------------------------------------------
+La página presenta, de arriba abajo:
+ 
+- Barra superior: soporte al cliente con teléfono, logotipo "Baristas" y
+  accesos de usuario y carrito.
+- Navegación: menú con Inicio, Moca Helado, Expreso, Capuchino, Más y Blog, y
+  un buscador.
+- Banner: mensaje "100% Natural, Café Fresco" y un botón "Comprar ahora".
+- Ventajas del servicio, en cuatro tarjetas: envío gratuito a nivel mundial en
+  pedidos superiores a $150, contrareembolso, tarjeta regalo y atención 24/7.
+- Mejores categorías: Café moca, Expreso Americano y Capuchino.
+- Mejores productos: cuatro cafés (Irish, Inglés, Australiano y Helado) con
+  valoración en estrellas, precio y, en algunos casos, descuento.
+- Galería: cinco imágenes en un mosaico.
+- Especiales: cuatro cafés (Irish, Inglés, Viena y Liqueurs).
+- Últimos blogs: tres tarjetas con imagen, fecha, texto y botón "Leer más".
+- Pie de página: información de contacto, enlaces de información, cuenta de
+  usuario, redes sociales, formulario de boletín y métodos de pago.
+ 
+Interacciones visuales (solo con CSS):
+- Al pasar el cursor sobre un producto, aparecen los botones de ver, favorito y
+  comparar.
+- Los enlaces del menú, los botones del carrito y los de lectura reaccionan al
+  cursor.
+- Las tarjetas de blog muestran botones de acción.
+ 
+4. CARACTERÍSTICAS PRINCIPALES
+--------------------------------------------------------------------------------
+- Diseño completo de una tienda en línea, con todas las secciones habituales.
+- Paleta cálida de tonos café (#c7a17a sobre fondo crema) definida con
+  variables CSS.
+- Tipografía Poppins en cinco pesos.
+- Sistema de medidas escalable basado en rem, con 1 rem = 10 px.
+- Banner y tarjetas de categoría con imagen de fondo y capa oscura de
+  contraste.
+- Galería en mosaico, con una imagen central que ocupa dos columnas y dos
+  filas.
+- Tarjetas de producto con etiquetas de descuento, precio anterior y precio
+  actual.
+- Diseño adaptable a tabletas y celulares.
+- Iconografía con Font Awesome.
+ 
+5. TECNOLOGÍAS UTILIZADAS
+--------------------------------------------------------------------------------
+- HTML5: estructura semántica con header, nav, main, section y footer.
+- CSS3: variables, Flexbox, Grid (con repeat y auto-fit), posicionamiento
+  absoluto, transiciones, pseudoclases, pseudoelementos y media queries.
+- Font Awesome 6.7.2: iconos, cargado desde una red de distribución.
+- Google Fonts: Poppins.
+ 
+6. FUNCIONAMIENTO
+--------------------------------------------------------------------------------
+El proyecto está formado por tres elementos:
+ 
+    index.html   estructura y contenido
+    styles.css   apariencia y adaptación a pantallas
+    img/         carpeta con las imágenes del sitio (banner, categorías,
+                 productos, galería, blog y pagos)
+ 
+a) El HTML organiza cada bloque en una sección con clases descriptivas, como
+   card-product o container-categories, y reutiliza el mismo patrón para
+   tarjetas de productos y blogs.
+b) El CSS comienza con utilidades comunes (.container, .heading-1) y continúa
+   por secciones, en el mismo orden en que aparecen en la página.
+c) Flexbox alinea el encabezado, el menú y las filas de contenido. CSS Grid
+   organiza las ventajas (4 columnas), las categorías y los blogs (3 columnas),
+   los productos (columnas automáticas) y la galería (mosaico de 4 x 2).
+d) Los botones de acción de cada producto permanecen ocultos y se desplazan a
+   la vista mediante la pseudoclase :hover.
+e) Con un ancho de 768 px o menos, se oculta el menú y se muestra el icono de
+   hamburguesa, se reduce el tamaño base del texto y las rejillas pasan a
+   menos columnas. Con 468 px o menos, el texto se reduce aún más y las
+   tarjetas se apilan en una sola columna.
+ 
+7. OBJETIVO DEL PROYECTO
+--------------------------------------------------------------------------------
+Practicar el diseño y la maquetación de una página web comercial completa,
+partiendo de una estructura real de e-commerce, y dejar una interfaz lista para
+ampliarse con funciones de compra, búsqueda y cuentas de usuario.
+ 
+8. CONOCIMIENTOS APLICADOS
+--------------------------------------------------------------------------------
+- Maquetación de una página completa con HTML semántico.
+- Diseño con CSS Grid y Flexbox.
+- Diseño adaptable (responsive) con media queries y unidades relativas.
+- Variables CSS y organización del código por secciones.
+- Efectos de interacción con :hover, transiciones y posicionamiento.
+- Imágenes de fondo con degradados superpuestos.
+- Uso de bibliotecas de iconos y fuentes externas.
+- Patrones de interfaz de comercio electrónico: tarjetas de producto,
+  descuentos, categorías, carrito y boletín.
 
 URL de este proyecto:
 https://coffee-shop-eugv.netlify.app
